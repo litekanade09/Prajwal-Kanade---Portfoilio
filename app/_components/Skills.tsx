@@ -1,17 +1,10 @@
 'use client';
 
 import SectionTitle from '@/components/SectionTitle';
-
 import { MY_STACK } from '@/lib/data';
-
 import { useGSAP } from '@gsap/react';
-
 import gsap from 'gsap';
-
 import { ScrollTrigger } from 'gsap/all';
-
-import Image from 'next/image';
-
 import React, { useRef } from 'react';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -19,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 const Skills = () => {
     const containerRef = useRef<HTMLDivElement>(null);
 
-    // Existing: Slide-up animation for titles and initial logo appearance
+    // Slide-up animation
     useGSAP(
         () => {
             const slideUpEl =
@@ -46,29 +39,7 @@ const Skills = () => {
         { scope: containerRef },
     );
 
-    // NEW: Animation for the logos - subtle floating and rotation
-    useGSAP(
-        () => {
-            // Target the Image element inside the new skill-logo-item class
-            gsap.to('.skill-logo-item img', {
-                rotation: 360, // Rotate 360 degrees
-                duration: 20, // Duration of one full rotation
-                repeat: -1, // Repeat infinitely
-                ease: 'linear', // Linear movement for smooth continuous spin
-                // Ensure it's active only when the main section is visible
-                scrollTrigger: {
-                    trigger: containerRef.current,
-                    start: 'top 80%', // Start the animation when the section enters view
-                    end: 'bottom 20%', // Stop when the section leaves view
-                    toggleActions: 'play pause resume pause', // Control playback based on scroll
-                },
-            });
-        },
-        { scope: containerRef },
-    );
-
-
-    // Existing: Fade and move out on scroll
+    // Fade and move out on scroll
     useGSAP(
         () => {
             const tl = gsap.timeline({
@@ -98,28 +69,18 @@ const Skills = () => {
                         <div className="grid sm:grid-cols-12" key={key}>
                             <div className="sm:col-span-5">
                                 <p className="slide-up text-5xl font-anton leading-none text-muted-foreground uppercase">
-                                    {key}
+                                    {key.replace(/_/g, ' ')}
                                 </p>
                             </div>
 
                             <div className="sm:col-span-7 flex gap-x-11 gap-y-9 flex-wrap">
                                 {value.map((item) => (
                                     <div
-                                        // Added 'skill-logo-item' to apply the new rotation animation
-                                        className="slide-up  flex gap-3.5 items-center leading-none"
-                                        key={item.name}
+                                        className="slide-up flex gap-3.5 items-center leading-none"
+                                        key={item}
                                     >
-                                        <div>
-                                            <Image
-                                                src={item.icon}
-                                                alt={item.name}
-                                                width="40"
-                                                height="40"
-                                                className="max-h-10"
-                                            />
-                                        </div>
-                                        <span className="text-2xl capitalize">
-                                            {item.name}
+                                        <span className="text-3xl capitalize">
+                                            {item}
                                         </span>
                                     </div>
                                 ))}

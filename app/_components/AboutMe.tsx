@@ -72,16 +72,24 @@ const AboutMe = () => {
                     </div>
                     <div className="md:col-span-7">
                         <div className="text-lg text-muted-foreground max-w-[450px]">
-                            <p className="slide-up-and-fade">
-                                passionate and versatile Full-Stack Developer 
-                                with hands-on experience in building scalable, secure, 
-                                and user-centric web applications using modern technologies. 
-                                I specialize in server-side development and frontend architecture .
-                            </p>
-                            <p className="mt-3 slide-up-and-fade">
-                                I possess a strong foundation in data structures, algorithms, and system design, allowing me to optimize performance and solve complex technical challenges across the entire stack. My focus is on delivering reliable, maintainable, and highly responsive digital solutions that drive efficiency and enhance user engagement.
-                            </p>
-                        </div>
+    <p className="slide-up-and-fade">
+        I&apos;m a passionate Software Engineer with hands-on
+        experience in building scalable backend systems, 
+        intelligent AI applications, and reliable software 
+        solutions. My interests span backend engineering, 
+        distributed systems, machine learning, Generative AI, 
+        and Agentic AI.
+    </p>
+
+    <p className="mt-3 slide-up-and-fade">
+        With a strong foundation in data structures, algorithms, 
+        and system design, I enjoy solving complex engineering 
+        challenges and transforming ideas into practical solutions. 
+        I focus on building secure, efficient, and maintainable 
+        systems that solve real-world problems and deliver 
+        meaningful impact.
+    </p>
+</div>
                     </div>
                 </div>
             </div>

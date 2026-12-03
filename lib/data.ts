@@ -18,278 +18,447 @@ export const SOCIAL_LINKS = [
 ];
 
 export const MY_STACK = {
-    frontend: [
-        {
-            name: 'JavaScript',
-            icon: '/logo/js.png',
-        },
-        {
-            name: 'TypeScript',
-            icon: '/logo/ts.png',
-        },
-        {
-            name: 'React',
-            icon: '/logo/react.png',
-        },
-        {
-            name: 'HTML',
-            icon: '/logo/html.png',
-        },
-        {
-            name: 'Tailwind CSS',
-            icon: '/logo/tailwind.png',
-        },
-        {
-            name: 'Redux',
-            icon: '/logo/redux.png',
-        },
-        
-        // {
-        //     name: 'GSAP',
-        //     icon: '/logo/gsap.png',
-        // },
-        {
-            name: 'Framer Motion',
-            icon: '/logo/framer-motion.png',
-        },
-        {
-            name: 'Figma',
-            icon: '/logo/figma.png',
-        },
-        {
-            name: 'Canva',
-            icon: '/logo/canva.png',
-        },
+    languages: [
+        'Python',
+        'JavaScript',
+        'TypeScript',
+        'SQL',
     ],
-    backend: [
-        {
-            name: 'Node.js',
-            icon: '/logo/node.png',
-        },
-        // {
-        //     name: 'NestJS',
-        //     icon: '/logo/nest.svg',
-        // },
-        {
-            name: 'Express.js',
-            icon: '/logo/express.png',
-        },
-        {
-            name: 'Java',
-            icon: '/logo/java.png',
-        },
+
+    frameworks_and_apis: [
+        'FastAPI',
+        'Next.js',
+        'React.js',
+        'Node.js',
+        'GraphQL',
+        'REST API',
     ],
-    database: [
-        {
-            name: 'MySQL',
-            icon: '/logo/mysql.svg',
-        },
-        // {
-        //     name: 'PostgreSQL',
-        //     icon: '/logo/postgreSQL.png',
-        // },
-        {
-            name: 'MongoDB',
-            icon: '/logo/mongodb.svg',
-        },
-        // {
-        //     name: 'Prisma',
-        //     icon: '/logo/prisma.png',
-        // },
+
+    generative_ai: [
+        'Large Language Models',
+        'RAG',
+        'LangChain',
+        'LangGraph',
+        'AI Agents',
+        'LLM Evaluation',
+        'AI Security'
     ],
-    tools: [
-        {
-            name: 'Git',
-            icon: '/logo/git.png',
-        },
-        {
-            name: 'Github',
-            icon: '/logo/github.png',
-        },
-        {
-            name: 'Postman',
-            icon: '/logo/postman.png',
-        },
+
+    ai_ml: [
+        'NLP',
+        'Neural Networks',
+        'Computer Vision',
+        'OpenCV',
+        'CNN',
+        'LSTM',
+    ],
+
+    databases: [
+        'PostgreSQL',
+        'MongoDB',
+    ],
+
+    infrastructure_and_tools: [
+        'Docker',
+        'Git',
+        'GitHub',
+        'Postman',
+    ],
+
+    software_engineering: [
+        'System Design',
+        'JWT Authentication',
+    ],
+
+    cloud: [
+        'AWS',
     ],
 };
 
 export const PROJECTS: IProject[] = [
     {
-        title: 'Real Time Sign Language Translator',
-        slug: 'real-time-sign-language-translator', // Original slug from the first placeholder project
-        // liveUrl: 'https://electroev.co.uk/', // Placeholder: Keep original URL link
-        sourceCode: 'https://github.com/litekanade09/Real-Time-Sign-Language-Translator', // ADDED: Placeholder source code link
-        year: 2025,
-        description: `
-      A full-stack application designed for low-latency, real-time translation of sign language gestures using machine learning models integrated with server-side endpoints.
-      
-      <br/> <br/> Key Features:
-      <ul>
-        <li> Real-Time Processing: Developed backend APIs to process live video streams and deliver real-time gesture predictions.</li>
-        <li> ML Integration: Integrated OpenCV inference with server-side and frontend components for low-latency detection.</li>
-        <li> Reliability: Implemented dynamic result handling, improving response reliability by 20%.</li>
-        <li> UX: Optimized UI for cross-device real-time support, ensuring a seamless user experience.</li>
-      </ul>`,
-        role: `
-      Full-Stack Developer
-      <ul>
-        <li> Backend: Developed and optimized APIs for fast processing of live video streams.</li>
-        <li> Integration: Handled the integration of OpenCV inference with server-side endpoints.</li>
-        <li> Frontend: Built responsive React.js UI components for the live video feed and dynamic results.</li>
-        <li> Performance: Optimized backend and UI performance for cross-device compatibility.</li>
-      </ul>`,
+        title: 'TraceLens - AI-Powered Incident Investigation',
+        slug: 'tracelens',
+        sourceCode: '', // Add GitHub repository
+        year: 2026,
         techStack: [
+            'Python',
+            'FastAPI',
+            'PostgreSQL',
+            'Redis',
+            'LangGraph',
+            'OpenTelemetry',
+            'Docker',
+            'Agentic AI',
+        ],
+        // thumbnail: '/projects/thumbnail/tracelens.png',
+        // longThumbnail: '/projects/long/tracelens.png',
+        // images: [
+        //     '/projects/images/tracelens.png',
+        // ],
+        description: `
+            An AI-powered production incident investigation system
+            designed to help engineers identify, analyze, and understand
+            failures in distributed software systems.
+
+            <br/><br/>
+            <strong>Status: In Development</strong>
+
+            <br/><br/> Planned Features:
+            <ul>
+                <li>Observability: Collect and correlate distributed traces, metrics, and logs.</li>
+                <li>Root Cause Analysis: Identify potential causes of production incidents using deterministic analysis and AI agents.</li>
+                <li>Agentic Investigation: Execute multi-step investigation workflows with evidence-based reasoning.</li>
+                <li>Human-in-the-Loop: Generate actionable investigation reports for engineer verification.</li>
+                <li>AI Security: Incorporate prompt injection protection and controlled agent execution.</li>
+                <li>AI Evaluation: Measure investigation accuracy, latency, reliability, and LLM costs.</li>
+            </ul>`,
+        role: `
+            Software & AI Engineer
+            <ul>
+                <li>Designing the overall system architecture and investigation pipeline.</li>
+                <li>Developing backend services and database architecture.</li>
+                <li>Designing agentic workflows and observability integrations.</li>
+                <li>Defining AI security, evaluation, and human approval mechanisms.</li>
+            </ul>`,
+    },
+
+    {
+        title: 'CertiGrade-ZD - Intelligent Answer Evaluation',
+        slug: 'certigrade-zd',
+        sourceCode: '', // Add GitHub repository
+        year: 2026,
+        techStack: [
+            'Python',
+            'JavaScript',
+            'SQL',
+            'LLMs',
+            'RAG',
+            'OCR',
+            'Fuzzy Logic',
+            'Conformal Prediction',
+            'LangChain',
+            'LangGraph',
+        ],
+        // thumbnail: '/projects/thumbnail/certigrade.png',
+        // longThumbnail: '/projects/long/certigrade.png',
+        // images: [
+        //     '/projects/images/certigrade.png',
+        // ],
+        description: `
+            A curriculum-grounded, human-in-the-loop AI system
+            for subjective answer evaluation with calibrated
+            uncertainty estimation.
+
+            The system aims to improve academic assessment by combining
+            curriculum knowledge, marking rubrics, fuzzy evaluation,
+            and large language models.
+
+            <br/><br/>
+            <strong>Status: Ongoing Final-Year Major Project</strong>
+
+            <br/><br/> Core Features and Objectives:
+            <ul>
+                <li>Curriculum Management: Manage curriculum documents, marking schemes, and evaluation rubrics.</li>
+                <li>Answer Extraction: Convert handwritten answer sheets into structured text using OCR.</li>
+                <li>Curriculum-Grounded Evaluation: Evaluate answers against relevant academic context using RAG.</li>
+                <li>Fuzzy Evaluation: Support partial-credit assessment of subjective answers.</li>
+                <li>Uncertainty Calibration: Estimate evaluation uncertainty using conformal prediction.</li>
+                <li>Human-in-the-Loop: Flag uncertain evaluations for faculty review and verification.</li>
+                <li>Reporting: Generate structured evaluation reports and maintain audit records.</li>
+            </ul>`,
+        role: `
+            AI & Software Engineer
+            <ul>
+                <li>Designing the AI evaluation architecture and processing pipeline.</li>
+                <li>Developing curriculum and rubric management workflows.</li>
+                <li>Working on uncertainty-aware evaluation methodologies.</li>
+                <li>Designing OCR, RAG, and LLM integration workflows.</li>
+                <li>Developing human review and evaluation reporting mechanisms.</li>
+            </ul>`,
+    },
+
+    {
+        title: 'ParkWise AI - Smart Parking Management',
+        slug: 'parkwise-ai',
+        sourceCode: 'https://github.com/litekanade09/ParkWise-AI', // Add GitHub repository
+        year: 2026,
+        techStack: [
+            'Python',
+            'YOLOv8',
+            'Flask',
+            'Node.js',
             'React.js',
-            'Tailwind CSS',
-            'TypeScript',
-            'TensorFlow.js',
+            'MongoDB',
+            'Computer Vision',
+        ],
+        // thumbnail: '/projects/thumbnail/parkwise.png',
+        // longThumbnail: '/projects/long/parkwise.png',
+        // images: [
+        //     '/projects/images/parkwise.png',
+        // ],
+        description: `
+            An AI-powered smart parking management system that
+            uses computer vision to detect parking space availability
+            and automate parking operations.
+
+            <br/><br/> Key Features:
+            <ul>
+                <li>Real-Time Detection: Detect available and occupied parking spaces using YOLOv8 and CCTV footage.</li>
+                <li>Parking Management: Automate parking slot availability tracking and management.</li>
+                <li>Booking System: Enable users to reserve available parking spaces.</li>
+                <li>Backend Integration: Connect computer vision inference with backend services.</li>
+                <li>Analytics: Provide dashboards for parking occupancy and operational insights.</li>
+            </ul>`,
+        role: `
+            AI & Full-Stack Developer
+            <ul>
+                <li>Worked on computer vision-based parking occupancy detection.</li>
+                <li>Integrated YOLOv8 inference with application services.</li>
+                <li>Developed parking management and booking workflows.</li>
+                <li>Integrated backend services with monitoring dashboards.</li>
+            </ul>`,
+    },
+
+    {
+        title: 'Real-Time Sign Language Translator',
+        slug: 'real-time-sign-language-translator',
+        sourceCode: 'https://github.com/litekanade09/Real-Time-Sign-Language-Translator',
+        year: 2025,
+        techStack: [
+            'Python',
+            'TensorFlow',
+            'CNN',
+            'LSTM',
+            'MediaPipe',
             'OpenCV',
+            'React.js',
+            'TypeScript',
             'REST APIs',
         ],
-        thumbnail: '/projects/thumbnail/rtslt.png', // Placeholder: Keep original photo
-        longThumbnail: '/projects/long/rtslt.png', // Placeholder: Keep original photo
-        images: [
-            '/projects/images/rtslt.png', // Placeholder: Keep original photo
-             // Placeholder: Keep original photo
-        ],
+        // thumbnail: '/projects/thumbnail/rtslt.png',
+        // longThumbnail: '/projects/long/rtslt.png',
+        // images: [
+        //     '/projects/images/rtslt.png',
+        // ],
+        description: `
+            An AI-powered sign language translation system designed
+            to bridge communication barriers using real-time computer
+            vision and deep learning.
+
+            <br/><br/> Key Features:
+            <ul>
+                <li>Gesture Recognition: Recognize sign language gestures from live video streams.</li>
+                <li>Deep Learning: Utilize CNN and LSTM architectures for spatial and temporal feature learning.</li>
+                <li>Landmark Extraction: Process hand and body landmarks using MediaPipe.</li>
+                <li>Dataset: Utilize a dataset containing 90,000+ videos across 250 sign language classes.</li>
+                <li>Real-Time Translation: Convert recognized gestures into readable text.</li>
+                <li>Accessibility: Support communication through sign-to-text and speech-based translation workflows.</li>
+            </ul>`,
+        role: `
+            AI & Full-Stack Developer
+            <ul>
+                <li>Worked on gesture recognition and deep learning pipelines.</li>
+                <li>Processed and prepared sign language training datasets.</li>
+                <li>Integrated machine learning inference with application services.</li>
+                <li>Developed real-time translation and visualization workflows.</li>
+                <li>Worked on inference performance and application responsiveness.</li>
+            </ul>`,
     },
+
     {
-        title: 'NutriAl- Al Powered Nutrition and Diet Planner',
-        slug: 'nutrial-ai', // Original slug from the first placeholder project
-        sourceCode: 'https://github.com/litekanade09/Nutri-AI/tree/master', // ADDED: Placeholder source code link
+        title: 'CreatorPulse - Creator Analytics SaaS',
+        slug: 'creatorpulse',
+        sourceCode: 'https://github.com/litekanade09/CreatorPulse', // Add repository if publicly available
+        year: 2025,
         techStack: [
+            'Python',
+            'FastAPI',
+            'Next.js',
+            'PostgreSQL',
+            'REST APIs',
+            'OAuth',
+            'Third-Party APIs',
+        ],
+        // thumbnail: '/projects/thumbnail/creatorpulse.png',
+        // longThumbnail: '/projects/long/creatorpulse.png',
+        // images: [
+        //     '/projects/images/creatorpulse.png',
+        // ],
+        description: `
+            A SaaS-based creator analytics platform designed to
+            centralize social media performance data and provide
+            actionable insights for creators and brands.
+
+            <br/><br/> Key Features:
+            <ul>
+                <li>Unified Analytics: Centralize social media performance metrics across platforms.</li>
+                <li>Data Integration: Integrate third-party social media APIs and OAuth workflows.</li>
+                <li>Analytics Pipeline: Collect and store daily performance statistics.</li>
+                <li>EMV Analytics: Calculate Earned Media Value to support brand monetization decisions.</li>
+                <li>Performance Tracking: Monitor engagement, reach, and audience growth.</li>
+                <li>Multi-Client Architecture: Manage client-specific accounts, credentials, and analytics data.</li>
+            </ul>`,
+        role: `
+            Backend & Full-Stack Developer
+            <ul>
+                <li>Developed backend services using FastAPI and Python.</li>
+                <li>Designed PostgreSQL schemas for creator analytics and historical metrics.</li>
+                <li>Implemented third-party API integration and data ingestion workflows.</li>
+                <li>Developed automated daily statistics collection pipelines.</li>
+                <li>Worked on analytics dashboards and EMV calculation workflows.</li>
+            </ul>`,
+    },
+
+    {
+        title: 'Nutri AI - AI-Powered Nutrition & Diet Planner',
+        slug: 'nutrial-ai',
+        sourceCode: 'https://github.com/litekanade09/Nutri-AI/tree/master',
+        year: 2025,
+        techStack: [
+            'Random Forest',
             'React.js',
             'Express.js',
             'MongoDB',
             'Tailwind CSS',
-            'Random Forest',
+            'Machine Learning',
         ],
-        thumbnail: '/projects/thumbnail/NutriAI.png', // Placeholder: Keep original photo
-        longThumbnail: '/projects/long/NutriAI.png', // Placeholder: Keep original photo
-        images: [
-            '/projects/images/NutriAi1.png', // Placeholder: Keep original photo
-            '/projects/images/Nutriai2.png', // Placeholder: Keep original photo
-            '/projects/images/Nutriai3.png', // Placeholder: Keep original photo
-             // Placeholder: Keep original photo
-        ],
-        // liveUrl: 'https://demo.epikcart.siphertech.com/', // Placeholder: Keep original URL link
-        year: 2025,
+        // thumbnail: '/projects/thumbnail/NutriAI.png',
+        // longThumbnail: '/projects/long/NutriAI.png',
+        // images: [
+        //     '/projects/images/NutriAi1.png',
+        //     '/projects/images/Nutriai2.png',
+        //     '/projects/images/Nutriai3.png',
+        // ],
         description: `
-            An AI-powered full-stack application that generates personalized diet plans using a Random Forest machine learning model. The platform manages user data and subscription tracking securely.
-            
-            <br/> <br/> Key Features:
+            An AI-powered nutrition and diet planning platform
+            that generates personalized meal recommendations
+            based on user goals, preferences, and budget.
+
+            <br/><br/> Key Features:
             <ul>
-                <li> AI Planning: Generates personalized diet plans based on user budget and goals.</li>
-                <li> API Integration: Integrated Random Forest model outputs via Express.js endpoints for dynamic plan rendering.</li>
-                <li> Data Security: Managed a MongoDB database for secure storage of 70+ user entries and subscription tracking.</li>
-                <li> Responsive Design: Designed a responsive UI to display personalized diet plans effectively.</li>
+                <li>Personalized Recommendations: Generate diet plans using a Random Forest model.</li>
+                <li>Budget-Aware Planning: Recommend meal plans based on individual financial constraints.</li>
+                <li>ML Integration: Integrate machine learning predictions with backend APIs.</li>
+                <li>Data Management: Manage 70+ user entries and subscription records using MongoDB.</li>
+                <li>Responsive Interface: Present personalized nutrition recommendations through an interactive dashboard.</li>
             </ul>`,
         role: `
-      Full-Stack Developer
-      <ul>
-        <li> Backend: Developed APIs to generate and serve personalized diet plans.</li>
-        <li> Database: Managed MongoDB for secure data storage and subscription tracking.</li>
-        <li> Integration: Integrated the Random Forest model with Express.js backend.</li>
-        <li> Frontend: Built the React.js UI and ensured responsiveness across devices.</li>
-      </ul>`,
+            ML & Full-Stack Developer
+            <ul>
+                <li>Integrated machine learning models with backend services.</li>
+                <li>Developed APIs for personalized diet recommendations.</li>
+                <li>Managed user and subscription data using MongoDB.</li>
+                <li>Developed responsive interfaces for nutrition planning.</li>
+            </ul>`,
     },
+
     {
-        title: 'EduTrack',
-        slug: 'edutrack', // Original slug from the first placeholder project
-        sourceCode: 'https://github.com/litekanade09/VCET-Edutrack', // ADDED: Placeholder source code link
+        title: 'EduTrack - Student Management System',
+        slug: 'edutrack',
+        sourceCode: 'https://github.com/litekanade09/VCET-Edutrack',
+        year: 2025,
         techStack: [
-            'React.js',
-            'Tailwind CSS',
-            'TypeScript',
             'Node.js',
             'MySQL',
-            'API Integration',
+            'React.js',
+            'TypeScript',
+            'Tailwind CSS',
+            'REST APIs',
             'JWT',
             'bcrypt',
         ],
-        thumbnail: '/projects/thumbnail/Edutrack.png', // Placeholder: Keep original photo
-        longThumbnail: '/projects/long/Edutrack.png', // Placeholder: Keep original photo
-        images: [
-            '/projects/images/Edutrack1.png', // Placeholder: Keep original photo
-            '/projects/images/Edutrack2.png', // Placeholder: Keep original photo
-            '/projects/images/Edutrack3.png', // Placeholder: Keep original photo
-        ],
-        // liveUrl: 'https://resume-roaster.vercel.app/', // Placeholder: Keep original URL link
-        year: 2025,
+        // thumbnail: '/projects/thumbnail/Edutrack.png',
+        // longThumbnail: '/projects/long/Edutrack.png',
+        // images: [
+        //     '/projects/images/Edutrack1.png',
+        //     '/projects/images/Edutrack2.png',
+        //     '/projects/images/Edutrack3.png',
+        // ],
         description: `
-      A full-stack application for managing student data, featuring robust search, filter, and sorting capabilities for large datasets. It includes secure user authentication and role-based access control.
-      
-      <br/> <br/> Key Features:
-      <ul>
-        <li> Data Management: Advanced search, filter, and sorting operations for student records.</li>
-        <li> Security: Implemented secure authentication and role-based access using JWT and bcrypt.</li>
-        <li> Performance: Optimized queries and database schemas for low-latency handling of large datasets.</li>
-        <li> UI/UX: Developed interactive and reusable React.js UI components for tables and dashboards.</li>
-      </ul><br/>
-      `,
-        role: `
-      Full-Stack Developer
-      <ul>
-        <li> Backend: Developed RESTful APIs for all student data management operations.</li>
-        <li> Database: Designed MySQL schemas and optimized queries with indexes and aggregation pipelines.</li>
-        <li> Frontend: Built the React.js UI with a focus on scalability and responsiveness.</li>
-        <li> Integration: Integrated Node.js APIs for dynamic data rendering.</li>
-      </ul>
-      `,
-    },
-    {
-        title: 'Air Quality Index Prediction System',
-        slug: 'aqi', // Original slug from the first placeholder project
-        sourceCode: 'https://github.com/litekanade09/AQI-Prediction-System', // ADDED: Placeholder source code link
-        techStack: [
-            'XGBoost',
-            'Streamlit',
-            'Pandas',
-            'Matplotlib',
-            'Scikit-learn',
-            'Python',
-            'AI / Machine Learning',
-        ],
-        thumbnail: '/projects/thumbnail/Air-Quality.png', // Placeholder: Keep original photo
-        longThumbnail: '/projects/long/Air-Quality.png', // Placeholder: Keep original photo
-        images: [
-            '/projects/images/Air-Quality.png', // Placeholder: Keep original photo
-            // '/projects/images/property-pro-2.png', // Placeholder: Keep original photo
-            // '/projects/images/property-pro-3.png', // Placeholder: Keep original photo
-        ],
-        // liveUrl: 'https://demo.propertypro.siphertech.com/', // Placeholder: Keep original URL link
-        year: 2024,
-        description:
-            `Developed an AI-powered Air Quality Index (AQI) Prediction System utilizing environmental dataset inputs. The system uses a machine learning approach to provide real-time AQI forecasts, demonstrating proficiency in data science pipeline development and deployment.
-            
-            <br/> <br/> Key Features:
+            A full-stack student management platform designed
+            to simplify academic data management through secure,
+            efficient, and structured digital workflows.
+
+            <br/><br/> Key Features:
             <ul>
-                <li> AI Model: Core prediction logic built using the XGBoost algorithm for high accuracy.</li>
-                <li> Data Processing: Used Pandas and Scikit-learn for efficient data preprocessing, feature engineering, and model training on environmental data.</li>
-                <li> Deployment: Deployed the prediction interface using Streamlit for easy user interaction and visualization.</li>
-                <li> Visualization: Integrated Matplotlib for visualizing prediction results and data patterns.</li>
+                <li>Student Management: Manage student records through structured CRUD operations.</li>
+                <li>Data Retrieval: Support advanced search, filtering, and sorting.</li>
+                <li>Authentication: Implement secure authentication using JWT and bcrypt.</li>
+                <li>Authorization: Restrict access through role-based access control.</li>
+                <li>Database Optimization: Improve data retrieval using optimized SQL queries and indexing.</li>
+                <li>Dashboard: Provide interactive interfaces for academic data management.</li>
             </ul>`,
         role: `
-      Data Science / ML Developer
-      <ul>
-        <li> Model Development: Trained and fine-tuned the XGBoost model for accurate AQI prediction.</li>
-        <li> Data Engineering: Managed the entire data pipeline from cleaning raw environmental data to feature selection using Pandas and Scikit-learn.</li>
-        <li> Deployment: Built and hosted the interactive prediction web application using Streamlit.</li>
-        <li> Analysis: Performed exploratory data analysis (EDA) and model performance evaluation.</li>
-      </ul>`,
+            Backend & Full-Stack Developer
+            <ul>
+                <li>Developed RESTful APIs for student management operations.</li>
+                <li>Designed relational database schemas using MySQL.</li>
+                <li>Implemented authentication and authorization workflows.</li>
+                <li>Optimized database queries and data retrieval operations.</li>
+                <li>Developed reusable frontend components and dashboards.</li>
+            </ul>`,
+    },
+
+    {
+        title: 'Air Quality Index Prediction System',
+        slug: 'aqi',
+        sourceCode: 'https://github.com/litekanade09/AQI-Prediction-System',
+        year: 2025,
+        techStack: [
+            'Python',
+            'XGBoost',
+            'Scikit-learn',
+            'Pandas',
+            'NumPy',
+            'Matplotlib',
+            'Streamlit',
+        ],
+        // thumbnail: '/projects/thumbnail/Air-Quality.png',
+        // longThumbnail: '/projects/long/Air-Quality.png',
+        // images: [
+        //     '/projects/images/Air-Quality.png',
+        // ],
+        description: `
+            A machine learning-based Air Quality Index prediction
+            system that analyzes environmental parameters to
+            estimate air pollution levels.
+
+            <br/><br/> Key Features:
+            <ul>
+                <li>Machine Learning: Utilize XGBoost for AQI prediction.</li>
+                <li>Environmental Analysis: Process parameters including PM2.5, PM10, NO2, SO2, CO, temperature, and humidity.</li>
+                <li>Data Engineering: Perform data cleaning, preprocessing, and feature engineering.</li>
+                <li>Visualization: Display environmental patterns and prediction results.</li>
+                <li>Interactive Application: Provide a user-friendly prediction interface using Streamlit.</li>
+                <li>Achievement: Secured a Top 5 position at the TechBlitz 2025 competition.</li>
+            </ul>`,
+        role: `
+            Machine Learning Developer
+            <ul>
+                <li>Developed and trained the XGBoost prediction model.</li>
+                <li>Performed exploratory data analysis and feature engineering.</li>
+                <li>Evaluated and optimized model performance.</li>
+                <li>Developed an interactive Streamlit application.</li>
+            </ul>`,
     },
 ];
 
 export const MY_EXPERIENCE = [
     {
-        title: 'Project Intern',
+        title: 'Backend Engineer Intern',
+        company: 'Axentra OS',
+        duration: 'July 2026 - September 2026',
+    },
+    {
+        title: 'Full Stack Engineer',
         company: 'DeltaSoft Systems',
-        duration: 'July 2025 - October 2025',
+        duration: 'December 2025 - March 2026',
     },
     {
         title: 'Full-Stack Developer',
         company: 'CodSoft',
-        duration: ' March 2025 - May 2025',
+        duration: 'August 2025 - October 2025',
     },
     {
         title: 'Frontend Developer',

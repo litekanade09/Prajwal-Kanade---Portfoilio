@@ -11,7 +11,14 @@ import { ScrollTrigger, TextPlugin } from 'gsap/all';
 gsap.registerPlugin(ScrollTrigger, TextPlugin);
 
 // Roles for typewriter effect
-const ROLES = ['FULL-STACK', 'FRONTEND', 'BACKEND'];
+const ROLES = [
+    'SOFTWARE',
+    'BACKEND',
+    'AI',
+    'AI BACKEND',
+    'ML',
+    'FULL STACK',
+];
 
 const Banner = () => {
     const containerRef = useRef<HTMLDivElement>(null);
@@ -92,28 +99,29 @@ const Banner = () => {
             >
                 {/* Left Content */}
                 <div className="max-md:grow max-md:flex flex-col justify-center items-start max-w-[544px]">
-                    <h1 className="banner-title slide-up-and-fade leading-[.95] text-6xl sm:text-[80px] font-anton">
+                    <h1 className="banner-title slide-up-and-fade leading-[.95] text-6xl sm:text-[95px] font-anton">
                         <span className="text-primary">
                             <span ref={titleRef}></span>
                             <span
                                 ref={cursorRef}
-                                className="ml-1 inline-block w-[2px] h-[0.9em] bg-primary align-[-0.1em]"
+                                className="ml-1 inline-block w-[2px] h-[0.9em] bg-primary "
                             ></span>
                         </span>
                         <br />
-                        <span className="ml-4">DEVELOPER</span>
+                        <span className="">ENGINEER</span>
                     </h1>
 
                     <p className="banner-description slide-up-and-fade mt-6 text-lg text-muted-foreground">
-                        Hi! I&apos;m{' '}
-                        <span className="font-medium text-foreground">
-                            Prajwal Kanade,
-                        </span>{' '}
-                        a creative Full-Stack Developer specializing in building
-                        scalable, secure, and highly responsive web applications.
-                        I bridge robust backend architecture with exceptional UI/UX,
-                        optimizing performance and reducing API latency across projects.
-                    </p>
+    Hi! I&apos;m{' '}
+    <span className="font-medium text-foreground">
+        Prajwal Kanade,
+    </span>{' '}
+    a Software Engineer passionate about building scalable backend
+    systems, intelligent AI applications, and reliable software
+    solutions. My interests lie in distributed systems, Generative AI,
+    and Agentic AI, with a focus on solving real-world problems
+    through efficient and secure engineering.
+</p>
 
                     <Button
                         as="link"
@@ -134,25 +142,25 @@ const Banner = () => {
                             1000+
                         </h5>
                         <p className="text-muted-foreground">
-                            Contributions on GitHub
+                            GitHub Contributions
                         </p>
                     </div>
 
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            4+
+                            6+
                         </h5>
                         <p className="text-muted-foreground">
-                            Completed Projects
+                            Engineering Projects
                         </p>
                     </div>
 
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            2+
+                            3+
                         </h5>
                         <p className="text-muted-foreground">
-                            Cracked Internships
+                            Internships Offers
                         </p>
                     </div>
                 </div>

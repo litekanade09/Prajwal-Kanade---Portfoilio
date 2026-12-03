@@ -2,11 +2,13 @@
 import parse from 'html-react-parser';
 import ArrowAnimation from '@/components/ArrowAnimation';
 import TransitionLink from '@/components/TransitionLink';
+import { SOCIAL_LINKS } from '@/lib/data';
 import { IProject } from '@/types';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
-import { ArrowLeft, ExternalLink, Github } from 'lucide-react';
+import { ArrowLeft, Github } from 'lucide-react';
+// import { ExternalLink } from 'lucide-react';
 import { useRef } from 'react';
 
 interface Props {
@@ -17,6 +19,10 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const ProjectDetails = ({ project }: Props) => {
     const containerRef = useRef<HTMLDivElement>(null);
+    const githubProfileUrl = SOCIAL_LINKS.find(
+        (link) => link.name.toLowerCase() === 'github',
+    )?.url;
+    const githubUrl = project.sourceCode || githubProfileUrl;
 
     useGSAP(
         () => {
@@ -63,26 +69,26 @@ const ProjectDetails = ({ project }: Props) => {
     );
 
     // parallax effect on images
-    useGSAP(
-        () => {
-            gsap.utils
-                .toArray<HTMLDivElement>('#images > div')
-                .forEach((imageDiv, i) => {
-                    gsap.to(imageDiv, {
-                        backgroundPosition: `center 0%`,
-                        ease: 'none',
-                        scrollTrigger: {
-                            trigger: imageDiv,
-                            start: () => (i ? 'top bottom' : 'top 50%'),
-                            end: 'bottom top',
-                            scrub: true,
-                            // invalidateOnRefresh: true, // to make it responsive
-                        },
-                    });
-                });
-        },
-        { scope: containerRef },
-    );
+    // useGSAP(
+    //     () => {
+    //         gsap.utils
+    //             .toArray<HTMLDivElement>('#images > div')
+    //             .forEach((imageDiv, i) => {
+    //                 gsap.to(imageDiv, {
+    //                     backgroundPosition: `center 0%`,
+    //                     ease: 'none',
+    //                     scrollTrigger: {
+    //                         trigger: imageDiv,
+    //                         start: () => (i ? 'top bottom' : 'top 50%'),
+    //                         end: 'bottom top',
+    //                         scrub: true,
+    //                         // invalidateOnRefresh: true, // to make it responsive
+    //                     },
+    //                 });
+    //             });
+    //     },
+    //     { scope: containerRef },
+    // );
 
     return (
         <section className="pt-5 pb-14">
@@ -102,18 +108,23 @@ const ProjectDetails = ({ project }: Props) => {
                 >
                     <div className="relative w-full">
                         <div className="flex items-start gap-6 mx-auto mb-10 max-w-[635px]">
-                            <h1 className="fade-in-later opacity-0 text-4xl md:text-[60px] leading-none font-anton overflow-hidden">
+                            <h1 className="fade-in-later opacity-0 min-w-0 text-4xl md:text-[60px] leading-none font-anton overflow-hidden">
                                 <span className="inline-block">
                                     {project.title}
                                 </span>
                             </h1>
 
-                            <div className="fade-in-later opacity-0 flex gap-2">
-                                {project.sourceCode && (
+                            <div className="fade-in-later opacity-0 flex gap-2 shrink-0">
+                                {githubUrl && (
                                     <a
-                                        href={project.sourceCode}
+                                        href={githubUrl}
                                         target="_blank"
                                         rel="noreferrer noopener"
+                                        aria-label={
+                                            project.sourceCode
+                                                ? `${project.title} GitHub repository`
+                                                : 'GitHub profile'
+                                        }
                                         className="hover:text-primary"
                                     >
                                         <Github size={30} />
@@ -178,11 +189,11 @@ const ProjectDetails = ({ project }: Props) => {
                     </div>
                 </div>
 
-                <div
+                {/* <div
                     className="fade-in-later relative flex flex-col gap-2 max-w-[800px] mx-auto"
                     id="images"
                 >
-                    {project.images.map((image) => (
+                    {project.images?.map((image) => (
                         <div
                             key={image}
                             className="group relative w-full aspect-[850/400] bg-background-light"
@@ -202,7 +213,7 @@ const ProjectDetails = ({ project }: Props) => {
                             </a>
                         </div>
                     ))}
-                </div>
+                </div> */}
             </div>
         </section>
     );
